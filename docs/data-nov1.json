@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T06:18:00Z",
+  "generated_at": "2026-11-27T10:01:00Z",
   "baseline_date": "2026-11-01",
   "baseline_label": "Nov 1, 2026",
   "reduction_target_pct": 15,
@@ -9,11 +9,11 @@
   "totals": {
     "baseline": 234,
     "target": 199,
-    "open": 188,
-    "incoming": 29,
-    "resolved": 76,
-    "pct": 19.7,
-    "to_go": -11,
+    "open": 161,
+    "incoming": 35,
+    "resolved": 97,
+    "pct": 31.2,
+    "to_go": -38,
     "tone": "green"
   },
   "teams": [
@@ -21,11 +21,11 @@
       "name": "Ebony",
       "baseline": 164,
       "target": 139,
-      "open": 122,
-      "incoming": 8,
-      "resolved": 47,
-      "pct": 25.6,
-      "to_go": -17,
+      "open": 113,
+      "incoming": 10,
+      "resolved": 51,
+      "pct": 31.1,
+      "to_go": -26,
       "status": "Past target",
       "tone": "green"
     },
@@ -33,21 +33,21 @@
       "name": "Pearl",
       "baseline": 59,
       "target": 50,
-      "open": 57,
-      "incoming": 15,
-      "resolved": 18,
-      "pct": 3.4,
-      "to_go": 7,
-      "status": "7 to go",
-      "tone": "red"
+      "open": 40,
+      "incoming": 14,
+      "resolved": 27,
+      "pct": 32.2,
+      "to_go": -10,
+      "status": "Past target",
+      "tone": "green"
     },
     {
       "name": "Synora",
       "baseline": 0,
       "target": 0,
       "open": 0,
-      "incoming": 1,
-      "resolved": 1,
+      "incoming": 2,
+      "resolved": 2,
       "pct": 100.0,
       "to_go": 0,
       "status": "Target met",
@@ -57,26 +57,30 @@
       "name": "Riva",
       "baseline": 12,
       "target": 10,
-      "open": 11,
-      "incoming": 5,
-      "resolved": 11,
-      "pct": 8.3,
-      "to_go": 1,
-      "status": "1 to go",
-      "tone": "red"
+      "open": 8,
+      "incoming": 9,
+      "resolved": 17,
+      "pct": 33.3,
+      "to_go": -2,
+      "status": "Past target",
+      "tone": "green"
     }
   ],
-  "resolved_total": 76,
-  "resolved_fixed": 28,
-  "resolved_disposition": 48,
+  "resolved_total": 97,
+  "resolved_fixed": 45,
+  "resolved_disposition": 52,
   "resolved_by_resolution": [
     {
       "label": "Fixed",
-      "count": 27
+      "count": 44
+    },
+    {
+      "label": "Data Fixed",
+      "count": 1
     },
     {
       "label": "Cannot Reproduce",
-      "count": 19
+      "count": 21
     },
     {
       "label": "Won't Fix",
@@ -84,22 +88,18 @@
     },
     {
       "label": "By Design",
-      "count": 6
+      "count": 7
     },
     {
       "label": "Duplicate",
       "count": 4
     },
     {
-      "label": "Data Fixed",
-      "count": 1
+      "label": "More info",
+      "count": 2
     },
     {
       "label": "External Dependency",
-      "count": 1
-    },
-    {
-      "label": "More info",
       "count": 1
     }
   ],
@@ -110,15 +110,15 @@
     },
     {
       "label": "2. Critical",
-      "count": 13
+      "count": 16
     },
     {
       "label": "3. Major",
-      "count": 46
+      "count": 63
     },
     {
       "label": "4. Minor",
-      "count": 14
+      "count": 15
     },
     {
       "label": "6. None",
