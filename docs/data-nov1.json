@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:20:37Z",
+  "generated_at": "2026-12-07T05:56:06Z",
   "baseline_date": "2026-11-01",
   "baseline_label": "Nov 1, 2026",
   "reduction_target_pct": 15,
@@ -11,7 +11,7 @@
     "target": 199,
     "open": 173,
     "incoming": 47,
-    "resolved": 107,
+    "resolved": 108,
     "pct": 26.1,
     "to_go": -26,
     "tone": "green"
@@ -35,7 +35,7 @@
       "target": 50,
       "open": 50,
       "incoming": 20,
-      "resolved": 32,
+      "resolved": 33,
       "pct": 15.3,
       "to_go": 0,
       "status": "At target",
@@ -66,13 +66,13 @@
       "tone": "green"
     }
   ],
-  "resolved_total": 107,
-  "resolved_fixed": 54,
+  "resolved_total": 108,
+  "resolved_fixed": 55,
   "resolved_disposition": 53,
   "resolved_by_resolution": [
     {
       "label": "Fixed",
-      "count": 53
+      "count": 54
     },
     {
       "label": "Data Fixed",
@@ -114,7 +114,7 @@
     },
     {
       "label": "3. Major",
-      "count": 69
+      "count": 70
     },
     {
       "label": "4. Minor",
