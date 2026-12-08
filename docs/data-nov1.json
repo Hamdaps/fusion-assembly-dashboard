@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:56:06Z",
+  "generated_at": "2026-12-08T05:28:04Z",
   "baseline_date": "2026-11-01",
   "baseline_label": "Nov 1, 2026",
   "reduction_target_pct": 15,
@@ -9,11 +9,11 @@
   "totals": {
     "baseline": 234,
     "target": 199,
-    "open": 173,
-    "incoming": 47,
-    "resolved": 108,
-    "pct": 26.1,
-    "to_go": -26,
+    "open": 172,
+    "incoming": 48,
+    "resolved": 110,
+    "pct": 26.5,
+    "to_go": -27,
     "tone": "green"
   },
   "teams": [
@@ -21,11 +21,11 @@
       "name": "Ebony",
       "baseline": 164,
       "target": 139,
-      "open": 115,
+      "open": 114,
       "incoming": 12,
-      "resolved": 52,
-      "pct": 29.9,
-      "to_go": -24,
+      "resolved": 54,
+      "pct": 30.5,
+      "to_go": -25,
       "status": "Past target",
       "tone": "green"
     },
@@ -33,12 +33,12 @@
       "name": "Pearl",
       "baseline": 59,
       "target": 50,
-      "open": 50,
-      "incoming": 20,
+      "open": 49,
+      "incoming": 21,
       "resolved": 33,
-      "pct": 15.3,
-      "to_go": 0,
-      "status": "At target",
+      "pct": 16.9,
+      "to_go": -1,
+      "status": "Past target",
       "tone": "green"
     },
     {
@@ -57,18 +57,18 @@
       "name": "Riva",
       "baseline": 12,
       "target": 10,
-      "open": 8,
+      "open": 9,
       "incoming": 12,
       "resolved": 21,
-      "pct": 33.3,
-      "to_go": -2,
+      "pct": 25.0,
+      "to_go": -1,
       "status": "Past target",
       "tone": "green"
     }
   ],
-  "resolved_total": 108,
+  "resolved_total": 110,
   "resolved_fixed": 55,
-  "resolved_disposition": 53,
+  "resolved_disposition": 55,
   "resolved_by_resolution": [
     {
       "label": "Fixed",
@@ -80,7 +80,7 @@
     },
     {
       "label": "Cannot Reproduce",
-      "count": 22
+      "count": 23
     },
     {
       "label": "Won't Fix",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Duplicate",
-      "count": 4
+      "count": 5
     },
     {
       "label": "More info",
@@ -110,11 +110,11 @@
     },
     {
       "label": "2. Critical",
-      "count": 19
+      "count": 20
     },
     {
       "label": "3. Major",
-      "count": 70
+      "count": 71
     },
     {
       "label": "4. Minor",
