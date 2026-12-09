@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:28:04Z",
+  "generated_at": "2026-12-09T04:08:50Z",
   "baseline_date": "2026-11-01",
   "baseline_label": "Nov 1, 2026",
   "reduction_target_pct": 15,
@@ -10,8 +10,8 @@
     "baseline": 234,
     "target": 199,
     "open": 172,
-    "incoming": 48,
-    "resolved": 110,
+    "incoming": 49,
+    "resolved": 112,
     "pct": 26.5,
     "to_go": -27,
     "tone": "green"
@@ -21,11 +21,11 @@
       "name": "Ebony",
       "baseline": 164,
       "target": 139,
-      "open": 114,
+      "open": 113,
       "incoming": 12,
-      "resolved": 54,
-      "pct": 30.5,
-      "to_go": -25,
+      "resolved": 55,
+      "pct": 31.1,
+      "to_go": -26,
       "status": "Past target",
       "tone": "green"
     },
@@ -34,8 +34,8 @@
       "baseline": 59,
       "target": 50,
       "open": 49,
-      "incoming": 21,
-      "resolved": 33,
+      "incoming": 22,
+      "resolved": 34,
       "pct": 16.9,
       "to_go": -1,
       "status": "Past target",
@@ -45,13 +45,13 @@
       "name": "Synora",
       "baseline": 0,
       "target": 0,
-      "open": 0,
+      "open": 1,
       "incoming": 3,
       "resolved": 3,
-      "pct": 100.0,
-      "to_go": 0,
-      "status": "Target met",
-      "tone": "green"
+      "pct": 0.0,
+      "to_go": 1,
+      "status": "1 to go",
+      "tone": "red"
     },
     {
       "name": "Riva",
@@ -66,9 +66,9 @@
       "tone": "green"
     }
   ],
-  "resolved_total": 110,
+  "resolved_total": 112,
   "resolved_fixed": 55,
-  "resolved_disposition": 55,
+  "resolved_disposition": 57,
   "resolved_by_resolution": [
     {
       "label": "Fixed",
@@ -84,7 +84,7 @@
     },
     {
       "label": "Won't Fix",
-      "count": 17
+      "count": 19
     },
     {
       "label": "By Design",
@@ -114,7 +114,7 @@
     },
     {
       "label": "3. Major",
-      "count": 71
+      "count": 73
     },
     {
       "label": "4. Minor",
