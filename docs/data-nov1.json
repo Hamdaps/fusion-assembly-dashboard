@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:08:50Z",
+  "generated_at": "2026-12-10T06:08:22Z",
   "baseline_date": "2026-11-01",
   "baseline_label": "Nov 1, 2026",
   "reduction_target_pct": 15,
@@ -9,11 +9,11 @@
   "totals": {
     "baseline": 234,
     "target": 199,
-    "open": 172,
-    "incoming": 49,
-    "resolved": 112,
-    "pct": 26.5,
-    "to_go": -27,
+    "open": 170,
+    "incoming": 52,
+    "resolved": 119,
+    "pct": 27.4,
+    "to_go": -29,
     "tone": "green"
   },
   "teams": [
@@ -22,8 +22,8 @@
       "baseline": 164,
       "target": 139,
       "open": 113,
-      "incoming": 12,
-      "resolved": 55,
+      "incoming": 13,
+      "resolved": 57,
       "pct": 31.1,
       "to_go": -26,
       "status": "Past target",
@@ -33,11 +33,11 @@
       "name": "Pearl",
       "baseline": 59,
       "target": 50,
-      "open": 49,
-      "incoming": 22,
-      "resolved": 34,
-      "pct": 16.9,
-      "to_go": -1,
+      "open": 46,
+      "incoming": 23,
+      "resolved": 38,
+      "pct": 22.0,
+      "to_go": -4,
       "status": "Past target",
       "tone": "green"
     },
@@ -57,22 +57,22 @@
       "name": "Riva",
       "baseline": 12,
       "target": 10,
-      "open": 9,
-      "incoming": 12,
-      "resolved": 21,
-      "pct": 25.0,
-      "to_go": -1,
-      "status": "Past target",
+      "open": 10,
+      "incoming": 13,
+      "resolved": 22,
+      "pct": 16.7,
+      "to_go": 0,
+      "status": "At target",
       "tone": "green"
     }
   ],
-  "resolved_total": 112,
-  "resolved_fixed": 55,
-  "resolved_disposition": 57,
+  "resolved_total": 119,
+  "resolved_fixed": 56,
+  "resolved_disposition": 63,
   "resolved_by_resolution": [
     {
       "label": "Fixed",
-      "count": 54
+      "count": 55
     },
     {
       "label": "Data Fixed",
@@ -84,7 +84,7 @@
     },
     {
       "label": "Won't Fix",
-      "count": 19
+      "count": 25
     },
     {
       "label": "By Design",
@@ -114,15 +114,15 @@
     },
     {
       "label": "3. Major",
-      "count": 73
+      "count": 77
     },
     {
       "label": "4. Minor",
-      "count": 16
+      "count": 18
     },
     {
       "label": "6. None",
-      "count": 2
+      "count": 3
     }
   ]
 }
