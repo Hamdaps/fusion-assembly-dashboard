@@ -32,10 +32,10 @@
       "stories_total": 134,
       "assignee": "Saloni",
       "insider_preview": true,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-245172",
@@ -47,10 +47,10 @@
       "stories_total": 8,
       "assignee": "Kunal Kumar",
       "insider_preview": true,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-246612",
@@ -62,10 +62,10 @@
       "stories_total": 41,
       "assignee": "Mayank Malukani",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-255932",
@@ -77,10 +77,10 @@
       "stories_total": 13,
       "assignee": "Vivek Gawari",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "Draft for PM/XD/Architecture/QA review — SDD v0.2 (as of 2026-10-27)", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "Draft for PM/XD/Architecture/QA review — SDD v0.2 (as of 2026-10-27)" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-268128",
@@ -92,10 +92,10 @@
       "stories_total": null,
       "assignee": "Anjali Rawat",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-278846",
@@ -107,10 +107,10 @@
       "stories_total": 26,
       "assignee": "Shwetank Srivastava",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-278853",
@@ -122,10 +122,10 @@
       "stories_total": 8,
       "assignee": "Tanvi Kulkarni",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-249533",
@@ -137,10 +137,10 @@
       "stories_total": 3,
       "assignee": "Shwetank Srivastava",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-256132",
@@ -152,10 +152,10 @@
       "stories_total": 134,
       "assignee": "Sibashis Bishi",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-277780",
@@ -167,10 +167,10 @@
       "stories_total": 8,
       "assignee": "Kunal Kumar",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-278861",
@@ -182,10 +182,10 @@
       "stories_total": 40,
       "assignee": "Saloni",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-248109",
@@ -197,10 +197,10 @@
       "stories_total": 3,
       "assignee": "Unassigned",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-250606",
@@ -212,10 +212,10 @@
       "stories_total": 16,
       "assignee": "Niraj Bute",
       "insider_preview": false,
-      "pm_spec": { "status": "Draft for PM/XD review — PM spec v0.2 (as of 2026-11-26)", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "Draft for PM/XD review — PM spec v0.2 (as of 2026-11-26)" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-255806",
@@ -227,10 +227,10 @@
       "stories_total": 0,
       "assignee": "Unassigned",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     },
     {
       "key": "FUS-255809",
@@ -242,10 +242,10 @@
       "stories_total": 0,
       "assignee": "Unassigned",
       "insider_preview": false,
-      "pm_spec": { "status": "—", "due": "—" },
-      "xd_spec": { "status": "—", "due": "—" },
-      "dev_spec": { "status": "—", "due": "—" },
-      "qa_spec": { "status": "—", "due": "—" }
+      "pm_spec": { "status": "—" },
+      "xd_spec": { "status": "—" },
+      "dev_spec": { "status": "—" },
+      "qa_spec": { "status": "—" }
     }
   ]
 }

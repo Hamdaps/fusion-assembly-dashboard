@@ -109,7 +109,6 @@
   tbody tr:hover { background: rgba(255,255,255,.04); }
 
   .spec-cell { min-width: 130px; }
-  .spec-due { font-size: 11px; color: var(--muted); margin-top: 3px; white-space: nowrap; }
 
   /* ── links ── */
   a { color: var(--accent); text-decoration: none; }
@@ -184,7 +183,7 @@
       <span class="pill pill-yellow">amber = in progress / draft</span>
       <span class="pill">grey = not started / unknown</span>
       <span>·</span>
-      <span>Spec columns show status + due date; “—” = pending / not yet defined.</span>
+      <span>Spec columns show spec status; “—” = pending / not yet defined.</span>
     </div>
   </div>
 
@@ -247,13 +246,13 @@ function progressCell(done, total) {
 }
 
 function specCell(spec) {
-  const s = spec || { status: '—', due: '—' };
-  const due = (s.due && s.due !== '—') ? fmtDate(s.due) : '—';
-  return `
-    <div class="spec-cell">
-      ${pill(s.status || '—', true)}
-      <div class="spec-due">due: ${esc(due)}</div>
-    </div>`;
+  const s = spec || { status: '—' };
+  const status = pill(s.status || '—', true);
+  // When a spec link is present, make the status lozenge itself clickable.
+  const content = s.link
+    ? `<a href="${esc(s.link)}" target="_blank" rel="noopener" title="Open spec">${status}</a>`
+    : status;
+  return `<div class="spec-cell">${content}</div>`;
 }
 
 function epicRow(e) {
